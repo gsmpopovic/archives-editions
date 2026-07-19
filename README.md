@@ -28,6 +28,7 @@ LSJ, Lewis & Short). Take them, share them, pass them on in the same spirit.
 
 ## Greek
 
+- **Marcus Aurelius — *The Meditations*** (complete, 12 books, with commentary) · [download](../../releases/tag/marcus-aurelius-meditations)
 - **Plotinus — *The Essential Enneads*** (nine treatises, with commentary) · [download](../../releases/tag/plotinus-essential-enneads)
 - **Plotinus — *Ennead* I.6, "On Beauty"** (with commentary) · [download](../../releases/tag/plotinus-ennead-i6)
 - **Longinus — *On the Sublime*** (with commentary) · [download](../../releases/tag/longinus-on-the-sublime)
