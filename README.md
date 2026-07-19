@@ -22,6 +22,8 @@ LSJ, Lewis & Short). Take them, share them, pass them on in the same spirit.
 ## Latin
 
 - **Catullus — *Carmina*** (complete, with commentary) · [download](../../releases/tag/catullus-carmina)
+- **Seneca — *On the Shortness of Life* (De Brevitate Vitae)** (with commentary) · [download](../../releases/tag/seneca-de-brevitate-vitae)
+- **Seneca — *On the Happy Life* (De Vita Beata)** (with commentary) · [download](../../releases/tag/seneca-de-vita-beata)
 - **Seneca — *Moral Epistle* 1** (with commentary) · [download](../../releases/tag/seneca-moral-epistle-1)
 - **Horace — *Odes*, Book 1** (vocabulary edition) · [download](../../releases/tag/horace-odes-1)
 - **Vergil — *Aeneid*, Book 4** (vocabulary edition) · [download](../../releases/tag/vergil-aeneid-4)
