@@ -6,16 +6,16 @@ the page, a running vocabulary keyed to every non-obvious word (dictionary form
 the Steadman readers — the book you actually need to read a text in the
 original.
 
-Each volume is a **versioned release** below — download the PDF (an *inline*
-Steadman layout and a cleaner *endnotes* layout are attached to each).
+Each volume is a **versioned release** below. Download the canonical
+running-vocabulary PDF; older endnotes-only assets are deprecated and unsupported.
 
 **License:** CC BY-SA 4.0 (required by the source texts and lexica — Perseus,
 LSJ, Lewis & Short). Take them, share them, pass them on in the same spirit.
 
-> The text, vocabulary, and morphology are pipeline-generated and validated
-> against a gold-standard lexicon. The **commentary is computationally drafted
-> and lightly reviewed** — a bright, tireless, occasionally-wrong companion, not
-> a peer-reviewed apparatus.
+> Vocabulary, morphology, and commentary use computational assistance.
+> Checks and review scope vary by volume: consult each release's editorial
+> notice. These readers do not claim a peer-reviewed critical apparatus or
+> guaranteed accuracy; human review is credited only when actually recorded.
 
 ---
 
@@ -30,6 +30,7 @@ LSJ, Lewis & Short). Take them, share them, pass them on in the same spirit.
 
 ## Greek
 
+- **Cleanthes — *Hymn to Zeus*** (running vocabulary and commentary; AI-reviewed, human review pending) · [download](../../releases/tag/cleanthes-hymn-zeus)
 - **Marcus Aurelius — *The Meditations*** (complete, 12 books, with commentary) · [download](../../releases/tag/marcus-aurelius-meditations)
 - **Plotinus — *The Essential Enneads*** (nine treatises, with commentary) · [download](../../releases/tag/plotinus-essential-enneads)
 - **Plotinus — *Ennead* I.6, "On Beauty"** (with commentary) · [download](../../releases/tag/plotinus-ennead-i6)
